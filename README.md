@@ -1,2 +1,2 @@
 # Healthpools
-Healthpools Description here
+Provides healthpool and hitbox components
