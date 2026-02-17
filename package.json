@@ -1,0 +1,13 @@
+{
+  "name": "com.umbrason.healthpools",
+  "version": "1.0.0",
+  "displayName": "Healthpools",
+  "dependencies": {
+    "com.umbrason.umbrasonsutils": "1.0.0"
+  },
+  "keywords": [],
+  "author": {
+    "name": "Umbrason"
+  },
+  "hideInEditor": false
+}
